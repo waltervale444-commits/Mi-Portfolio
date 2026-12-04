@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <title>Mi Portfolio</title>
+</head>
+<body>
+    <header>
+        <div class="header-superior">
+            <h1>Walter Juan Vale</h1>
+            <div class="header-controles">
+                <button class="boton-tema" id="boton-tema" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                    <span>Modo oscuro</span>
+                </button>
+                <button class="boton-menu" id="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <nav id="menu-principal" aria-label="Menú principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#tecnologias">Tecnologías</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <section class="hero" id="inicio">
+
+        <div class="hero_img">
+            <img src="img/yo.jpg" alt="foto de perfil"> <!--opcion alternativa por si se desvia la imagen= <img src="img/Sin título.jpg" class="hero_img" alt="foto de perfil">-->
+            
+            <div class="redes" aria-label="Redes y contacto">
+            <a href="mailto:waltervale@gmail.com" aria-label="Enviar correo a Walter">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/walter-vale-3613b728b" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Walter en LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+        </div>
+        <div class="hero_text" id="sobre-mi">
+            <h2>Hola, soy Walter</h2>
+            <p><!---escribir parrafo--->
+                Técnico Superior en Análisis de Sistemas con especialización en desarrollo Backend. Experiencia en programación,
+                gestión de bases de datos, desarrollo de APIs y optimización de procesos para aplicaciones web y sistemas informáticos.
+                Me enfoco en desarrollar soluciones eficientes, escalables y mantenibles, combinando el análisis de requerimientos con
+                la implementación de soluciones técnicas orientadas a las necesidades de cada proyecto.Me interesa continuar creciendo
+                profesionalmente, incorporar nuevas tecnologías y participar en proyectos que representen nuevos desafíos y oportunidades
+                de aprendizaje.
+            </p>
+        </div>
+
+    </section>
+    <!--SECCION DE TECNOLOGIAS-->
+    <section class="tecnologias" id="tecnologias">
+        <h2>Tecnologias</h2>
+
+        <!-- contenedor general de las tarjetas-->
+         <div class="grid_tecnologias">
+            <!-- TARJETA 1-->
+             <div class="card-tecnologias">
+
+                <h3>Lenguajes</h3>
+                <div class="tec-iconos">
+                    <div class="tecnologia">
+                        <i class="devicon-c-plain colored"></i>
+                        <span>C</span> <!-- como una nota-->
+                    </div>
+                    <div class="tecnologia">
+                        <i class="devicon-cplusplus-plain colored"></i>
+                        <span>C++</span> <!-- como una nota-->
+                    </div>
+                    <div class="tecnologia">
+                        <!-- devicon.dev: pagina para buscar iconos.-->
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
+                        <span>Python</span>
+                    </div>
+                    <div class="tecnologia">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript</span> <!-- como una nota-->
+                    </div>
+                </div>
+             </div>
+             <!-- TARJETA 2 -->
+              <div class="card-tecnologias">
+
+                <h3>Desarrollo Web</h3>
+                <div class="tec-iconos">
+                    <div class="tecnologia">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tecnologia">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+              </div>
+              <!-- TARJETA 3-->
+               <div class="card-tecnologias">
+
+                <h3>Base de Datos</h3>
+                <div class="tec-iconos">
+                    <div class="tecnologia">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="tecnologia">
+                        <img src="img/Microsoft-Access-Logo.png" alt="Microsoft Access">
+                        <span>Microsoft Access</span>
+                    </div>
+                </div>
+               </div>
+               <!-- TARJETA 4-->
+                <div class="card-tecnologias">
+
+                    <h3>Herramientas</h3>
+                    <div class="tec-iconos">
+                        <div class="tecnologia">
+                            <i class="devicon-vscode-plain colored"></i>
+                            <span>Visual Studio Code</span>
+                        </div>
+                    </div>
+
+                </div>
+         </div>
+    </section>
+    <!-- SECCION POYECTOS -->
+    <section class="proyectos" id="proyectos">
+        <h2>Proyectos</h2>
+        <!--PROYECTO 1-->
+        <article class="proyecto">
+            <div class="proyecto-contenido">
+                <!-- INFORMACIÓN DEL PROYECTO -->
+                <div class="proyecto-info">
+                    <h3>Pagina Web Accesorios Tecnologicos</h3>
+                    <div class="proyecto-tecnologias">
+                        <i class="devicon-html5-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+                    </div>
+                    <p>
+                        Sistema web destinado a presentar la información del negocio, exhibir sus productos
+                        y ofrecer un canal de contacto directo para los usuarios. La propuesta busca fortalecer
+                        la presencia digital de la marca, facilitar el acceso a la información y brindar una
+                        experiencia de navegación clara, intuitiva y atractiva.
+                        El diseño está enfocado en destacar la identidad visual de la marca y presentar sus
+                        productos de manera organizada, permitiendo a los usuarios conocer la propuesta del
+                        negocio y establecer contacto de forma sencilla.
+                    </p>
+                </div>
+                <!-- CAPTURA PRINCIPAL -->
+                <div class="proyecto-demo">
+                    <img src="img/principal.png" alt="Captura principal del proyecto">
+                </div>
+                <!-- GALERÍA -->
+                <div class="proyecto-galeria">
+                    <img class="captura" src="img/galeria1.png" alt="Captura 1 del proyecto">
+                    <img class="captura" src="img/galeria2.png" alt="Captura 2 del proyecto">
+                </div>
+            </div>
+        </article>
+    </section>
+    <section class="contacto" id="contacto">
+        <div class="contacto-contenido">
+            <p class="contacto-etiqueta">HABLEMOS</p>
+            <h2>¿Tenés una idea o proyecto?</h2>
+            <p class="contacto-intro">Estoy abierto a nuevos desafíos y oportunidades. Podés encontrar mis datos de contacto acá.</p>
+            <div class="contacto-tarjetas">
+                <article class="contacto-tarjeta">
+                    <a class="contacto-icono" href="mailto:waltervale@gmail.com" aria-label="Enviar correo a Walter"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                    <h3>Correo electrónico</h3>
+                </article>
+                <article class="contacto-tarjeta">
+                    <a class="contacto-icono" href="https://www.linkedin.com/in/walter-vale-3613b728b" target="_blank" rel="noopener noreferrer" aria-label="Abrir perfil de Walter en LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    <h3>LinkedIn</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-superior">
+                <a class="pie-marca" href="#inicio" aria-label="Walter Juan Vale, volver al inicio">
+                    <span class="pie-monograma" aria-hidden="true">WV</span>
+                    <span class="pie-identidad">
+                        <strong>Walter Juan Vale</strong>
+                        <small>Análisis de sistemas · Backend</small>
+                    </span>
+                </a>
+                <nav class="pie-enlaces" aria-label="Enlaces del pie de página">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#contacto">Contacto</a>
+                </nav>
+            </div>
+            <div class="pie-inferior">
+                <p class="pie-firma">
+                    <span>°Walter Juan Vale</span>
+                    <span class="pie-separador" aria-hidden="true">°</span>
+                    <strong>Portfolio</strong>
+                </p>
+                <a class="pie-volver" href="#inicio"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Volver arriba</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
